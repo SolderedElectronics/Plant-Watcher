@@ -11,9 +11,9 @@ OneWire ow(7);
 DallasTemperature ds(&ow);
 
 const int SOIL_PIN = 6;
-const char* SSID = "Stefan";
-const char* PASS = "granatir";
-const char* WEBHOOK = "https://webhook.site/79927188-abca-4497-b2eb-185155bf8f44";
+const char* SSID = "your ssid";
+const char* PASS = "your password";
+const char* WEBHOOK = "your webhook id";
 const int SLEEP_S = 300;
 
 void setup() {
